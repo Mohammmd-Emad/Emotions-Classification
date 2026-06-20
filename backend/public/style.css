@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.card {
+    background: white;
+    border-radius: 32px;
+    padding: 24px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.image-preview {
+    width: 100%;
+    aspect-ratio: 1;
+    background: #f0f2f5;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.image-preview img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.image-preview #placeholder {
+    color: #aaa;
+    font-size: 1.2rem;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+button, input[type="file"] {
+    background: #4f46e5;
+    border: none;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 40px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.2s;
+}
+
+button:hover {
+    background: #4338ca;
+    transform: scale(0.98);
+}
+
+input[type="file"] {
+    background: #10b981;
+    padding: 10px 20px;
+}
+
+input[type="file"]:hover {
+    background: #059669;
+}
+
+.result {
+    background: #f9fafb;
+    border-radius: 24px;
+    padding: 20px;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.emotion {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #4f46e5;
+}
+
+.confidence {
+    font-size: 1.2rem;
+    color: #374151;
+    margin: 8px 0;
+}
+
+.details {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-top: 12px;
+}
+/* Add this to style.css */
+.image-preview video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 24px;
+}

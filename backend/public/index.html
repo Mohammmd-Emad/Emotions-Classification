@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Emotion Classifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>😊 Emotion Classifier</h1>
+        <div class="card">
+            <!-- Preview area for both uploaded image and camera capture -->
+            <div class="image-preview">
+                <img id="preview" src="#" alt="Preview" style="display: none;">
+                <video id="video" autoplay playsinline style="display: none;"></video>
+                <canvas id="canvas" style="display: none;"></canvas>
+                <div id="placeholder">No image selected</div>
+            </div>
+            
+            <div class="controls">
+                <input type="file" id="fileInput" accept="image/*">
+                <button id="uploadBtn">Upload Image</button>
+                <button id="cameraBtn">Open Camera</button>
+                <button id="captureBtn" style="display: none;">Take Photo</button>
+                <button id="closeCameraBtn" style="display: none;">Close Camera</button>
+            </div>
+            
+            <div class="result" id="result" style="display: none;">
+                <h2>Prediction:</h2>
+                <div class="emotion" id="emotion">-</div>
+                <div class="confidence" id="confidence">-</div>
+                <div class="details" id="details"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
